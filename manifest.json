@@ -1,0 +1,18 @@
+{
+  "name": "Scannerfrequenties",
+  "short_name": "Scannerfreq",
+  "description": "Benelux scannerfrequenties - 21.000+ kanalen",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0e1117",
+  "theme_color": "#0e1117",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
